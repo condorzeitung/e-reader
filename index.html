@@ -506,7 +506,7 @@
       const downloadTip = document.getElementById('download-tip');
 
       const editionFiles = [
-        'CondorFinDeAno.pdf',
+        'Condor_12_25.pdf',
         'Condor_12_18.pdf',
         'Condor_12_11.pdf',
         'Condor_12_04.pdf',
@@ -549,7 +549,7 @@
           return parseEditionDate(b.fileName) - parseEditionDate(a.fileName);
         });
 
-      let activeEdition = editions[0] ? editions[0].fileName : 'CondorFinDeAno.pdf';
+      let activeEdition = editions[0] ? editions[0].fileName : 'Condor_12_25.pdf';
 
       function formatEditionLabel(fileName) {
         const match = fileName.match(/Condor_(\d{2})_(\d{2})\.pdf$/i);
